@@ -1,34 +1,46 @@
 # AI for Curious Researchers
 
-Workshop materials that teach researchers and HDR students to use language models effectively and responsibly. No machine learning background is assumed.
+A hands-on workshop for researchers and research students who want to use AI tools well, and know when not to. No machine learning background is needed, and every activity has a version without code.
 
-> **Status: planned.** This repo holds the outline. The materials are not written yet, and the workshop has not been delivered.
+## What people take home
 
-## Who it is for
-
-Researchers from any discipline who can run a notebook and want to use AI on their own documents or data.
-
-## Planned sessions
-
-| # | Session | Participants leave with |
+| Session | Time | You leave with |
 |---|---|---|
-| 1 | How language models work, and why they make things up | A mental model of tokens, embeddings and attention |
-| 2 | Prompting for research tasks | A tested prompt with a structured output |
-| 3 | Ask questions of your own documents (RAG) | A small working RAG notebook with citations |
-| 4 | Can I trust this answer? | A 20-item evaluation of their own task |
-| 5 | Responsible use | A completed checklist on privacy, consent, copyright and disclosure |
+| [1. How language models work](notebooks/1_how_language_models_work.ipynb) | 40 min | A tiny working language model, and a clear idea of why AI makes things up |
+| [2. Prompting for research](notebooks/2_prompting_for_research.ipynb) | 40 min | A prompt that asks for evidence, and a way to check the replies |
+| [3. Ask your own documents](notebooks/3_ask_your_documents.ipynb) | 50 min | A small search tool that shows its sources |
+| [4. Can I trust this answer?](notebooks/4_can_i_trust_this_answer.ipynb) | 50 min | A 20-item test you can adapt to your own task |
+| [5. Responsible use](responsible_use_checklist.md) | 40 min | A checklist filled in for your own project |
 
-## Roadmap
+## For facilitators
 
-- [ ] Notebooks that run on free Google Colab
-- [ ] Public sample dataset, so nobody uploads sensitive data
-- [ ] Slides and a facilitator guide with timings
-- [ ] Responsible-use checklist
-- [ ] Plain-language glossary
-- [ ] Feedback form and a pilot session
+- [Facilitator guide](guide.md): timings, what to ask, what to watch for, and what to do when something breaks
+- [Slides](slides.md): plain Markdown, which [Marp](https://marp.app) turns into a deck
+- [Glossary](glossary.md) and [feedback form](feedback_form.md) to print
 
-## Design principles
+## How it is designed
 
-- Every session ends with something the participant can reuse.
-- Failures are demonstrated, not hidden.
-- Each exercise has a version that needs no coding.
+- **You see it fail.** Each session shows an AI mistake, then a way to catch it.
+- **Nothing private is needed.** All example data is invented, and nobody has to upload anything.
+- **No account or key is needed.** Session 2 works with any AI tool your institution allows, or with the sample replies provided.
+- **Invented examples are labelled.** The "tools" compared in session 4 are made up to teach the idea, and the notebook says so.
+
+## Run it
+
+Open the notebooks in Google Colab, or on your own computer:
+
+```bash
+pip install -r requirements.txt jupyterlab
+jupyter lab
+```
+
+The notebooks are tested by running each one from start to finish:
+
+```bash
+pip install pytest
+python -m pytest
+```
+
+## Status
+
+The materials are complete, but the workshop **has not been run with a group yet**. The timings are estimates. Feedback from a first session would improve it, so please open an issue if you try it.
