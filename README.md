@@ -1,4 +1,4 @@
-# AI for Researchers: Hands-on Workshop
+# AI for Curious Researchers
 
 Workshop materials that teach researchers and HDR students to use language models effectively and responsibly. No machine learning background is assumed.
 
