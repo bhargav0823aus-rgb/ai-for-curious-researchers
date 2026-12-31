@@ -8,6 +8,10 @@ Every notebook, step and function in this workshop: what it does, and why it is 
 
 Session 1. Builds a tiny language model, and shows why fluent text can be false.
 
+The whole model is one table: for each word, which words came next and how often. Writing a sentence means looking up the last word, picking one of the followers, and doing the same again.
+
+The cell that counts invented sentences is the most important one. Stop there and let people react before you go on.
+
 | Part | What it does | Why it is there |
 |---|---|---|
 | Step 1 | Counts which word follows which in twelve invented sentences | This is all the "training" the tiny model gets |
@@ -21,6 +25,10 @@ Session 1. Builds a tiny language model, and shows why fluent text can be false.
 ## 2_prompting_for_research.ipynb
 
 Session 2. Builds a prompt that asks for evidence, and checks the replies.
+
+The notebook goes from asking to checking. First comes a prompt that demands a quote for every answer, then a function that looks for these quotes in the study.
+
+The last example passes all checks and is still wrong. It is there so that nobody leaves with the idea that a program can do the reading for them.
 
 | Part | What it does | Why it is there |
 |---|---|---|
@@ -36,6 +44,10 @@ Session 2. Builds a prompt that asks for evidence, and checks the replies.
 
 Session 3. A small search tool that shows its sources.
 
+This is a complete small version of what is called RAG: find the text, put it into the prompt, and ask for an answer from this text only. The step with the language model is left to you, so that no account is needed.
+
+The ten test questions are chosen so that some use the words of the rules and some do not.
+
 | Part | What it does | Why it is there |
 |---|---|---|
 | Step 1 | Twelve rules from a library that does not exist | A model cannot already know the answers |
@@ -49,6 +61,8 @@ Session 3. A small search tool that shows its sources.
 ## 4_can_i_trust_this_answer.ipynb
 
 Session 4. A 20-item test for any AI tool.
+
+Two tools are compared in three steps, and each step changes the picture. Accuracy says that both are fine. Looking at each label shows that one is useless. The range shows that twenty items are too few to be sure of the other.
 
 | Part | What it does | Why it is there |
 |---|---|---|
