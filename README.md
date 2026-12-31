@@ -25,6 +25,12 @@ A hands-on workshop for researchers and research students who want to use AI too
 - **No account or key is needed.** Session 2 works with any AI tool your institution allows, or with the sample replies provided.
 - **Invented examples are labelled.** The "tools" compared in session 4 are made up to teach the idea, and the notebook says so.
 
+## Code map
+
+![Every notebook and function](docs/code-map.png)
+
+Orange boxes are the notebooks, and the blue box is the test that checks them. **[Read the full guide](docs/CODE_MAP.md)** for what every step and function does, and why it is there.
+
 ## Run it
 
 Open the notebooks in Google Colab, or on your own computer:
