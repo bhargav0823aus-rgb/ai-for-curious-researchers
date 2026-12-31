@@ -4,8 +4,6 @@ Every notebook, step and function in this workshop: what it does, and why it is 
 
 ![Code map](code-map.png)
 
-Orange boxes are the notebooks that people open in a session. The blue box is the test that checks them.
-
 ## 1_how_language_models_work.ipynb
 
 Session 1. Builds a tiny language model, and shows why fluent text can be false.

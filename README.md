@@ -29,7 +29,7 @@ A hands-on workshop for researchers and research students who want to use AI too
 
 ![Every notebook and function](docs/code-map.png)
 
-Orange boxes are the notebooks, and the blue box is the test that checks them. **[Read the full guide](docs/CODE_MAP.md)** for what every step and function does, and why it is there.
+**[Read the full guide](docs/CODE_MAP.md)** to see why each step and function is there.
 
 ## Run it
 
