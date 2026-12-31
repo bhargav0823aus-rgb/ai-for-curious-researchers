@@ -1,4 +1,4 @@
-# AI for Curious Researchers
+# AI Workshop for Researchers
 
 A hands-on workshop for researchers and research students who want to use AI tools well, and know when not to. No machine learning background is needed, and every activity has a version without code.
 

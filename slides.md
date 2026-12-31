@@ -3,7 +3,7 @@ marp: true
 paginate: true
 ---
 
-# AI for Curious Researchers
+# AI Workshop for Researchers
 
 A hands-on workshop
 

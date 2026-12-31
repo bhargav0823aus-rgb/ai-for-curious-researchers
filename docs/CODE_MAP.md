@@ -1,4 +1,4 @@
-# Code map: AI for Curious Researchers
+# Code map: AI Workshop for Researchers
 
 Every notebook, step and function in this workshop: what it does, and why it is there.
 
